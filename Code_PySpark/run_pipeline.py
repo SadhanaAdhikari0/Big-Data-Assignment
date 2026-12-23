@@ -40,6 +40,8 @@ else:
         LOCAL_CSV_PATH,
         "earthquakes_1900_2026.csv",
         os.path.join("data", "earthquakes_1900_2026.csv"),
+        os.path.join("..", "Kaggle_Dataset", "earthquakes_1900_2026.csv"),
+        os.path.join("Kaggle_Dataset", "earthquakes_1900_2026.csv"),
         os.path.join("..", "08_Kaggle_Dataset", "earthquakes_1900_2026.csv"),
         os.path.join("08_Kaggle_Dataset", "earthquakes_1900_2026.csv"),
         os.path.expanduser("~/Downloads/earthquakes_1900_2026.csv"),
@@ -48,6 +50,8 @@ else:
     DATA_PATH = next((p for p in candidates if p and os.path.exists(p)), "earthquakes_1900_2026.csv")
     default_export = next(
         (os.path.abspath(p) for p in [
+            os.path.join("..", "Tableau_Public_Direct_Import", "tableau_exports"),
+            os.path.join("Tableau_Public_Direct_Import", "tableau_exports"),
             os.path.join("..", "03_Tableau_Public_Direct_Import", "tableau_exports"),
             os.path.join("03_Tableau_Public_Direct_Import", "tableau_exports"),
         ] if os.path.exists(os.path.dirname(p))),
@@ -55,6 +59,8 @@ else:
     )
     default_bench = next(
         (os.path.abspath(p) for p in [
+            os.path.join("..", "Execution_Logs_and_Benchmark"),
+            "Execution_Logs_and_Benchmark",
             os.path.join("..", "05_Execution_Logs_and_Benchmark"),
             "05_Execution_Logs_and_Benchmark",
         ] if os.path.exists(p)),
