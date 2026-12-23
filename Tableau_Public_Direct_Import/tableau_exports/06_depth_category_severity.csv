@@ -1,0 +1,22 @@
+depth_category,mag_category,event_count,avg_mag,avg_depth_km
+Deep (300-700km),Minor (2.5-3),22,2.945,412.66
+Deep (300-700km),Light (3-4),4961,3.866,467.21
+Deep (300-700km),Moderate (4-5),28937,4.425,509.96
+Deep (300-700km),Strong (5-6),3127,5.404,523.45
+Deep (300-700km),Major (6-7),450,6.436,520.53
+Deep (300-700km),Great (7-8),105,7.341,534.83
+Deep (300-700km),Massive (8+),3,8.233,609.8
+Intermediate (70-300km),Minor (2.5-3),24748,2.721,111.17
+Intermediate (70-300km),Light (3-4),34334,3.627,130.38
+Intermediate (70-300km),Moderate (4-5),88574,4.457,139.45
+Intermediate (70-300km),Strong (5-6),10501,5.356,130.95
+Intermediate (70-300km),Major (6-7),939,6.383,144.18
+Intermediate (70-300km),Great (7-8),151,7.371,151.15
+Intermediate (70-300km),Massive (8+),5,8.16,143.78
+Shallow (0-70km),Minor (2.5-3),270359,2.721,13.4
+Shallow (0-70km),Light (3-4),208360,3.484,17.93
+Shallow (0-70km),Moderate (4-5),313052,4.501,25.47
+Shallow (0-70km),Strong (5-6),60869,5.401,25.67
+Shallow (0-70km),Major (6-7),9909,6.353,24.2
+Shallow (0-70km),Great (7-8),1024,7.369,25.4
+Shallow (0-70km),Massive (8+),72,8.32,25.86

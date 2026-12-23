@@ -1,0 +1,16 @@
+rank,feature,importance
+1,magType_grp_ohe_mb,0.266903
+2,magType_grp_ohe_ml,0.073812
+3,longitude,0.071521
+4,rms_imp,0.056002
+5,latitude,0.055071
+6,magType_grp_ohe_mw,0.051439
+7,net_grp_ohe_us,0.047146
+8,abs_latitude,0.04172
+9,nst_imp,0.038081
+10,magType_grp_ohe_md,0.03399
+11,year,0.033916
+12,magType_grp_ohe_mwc,0.024498
+13,log_depth,0.024317
+14,gap_imp,0.023342
+15,rms_missing,0.019523

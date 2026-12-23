@@ -1,0 +1,1903 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workbook original-version="18.1" source-build="2026.3.0 (20263.26.1022.1645)" source-platform="win" version="18.1">
+  
+  
+  <preferences>
+    
+    
+    <preference name="ui.encoding.shelf.height" value="24"/>
+    
+    
+    <preference name="ui.encoding.shelf.width" value="24"/>
+    
+  
+  </preferences>
+  
+  
+  <datasources>
+    
+    
+    <datasource caption="01_decade_seismic_trend" inline="true" name="federated.01_decade_seismic_trend" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="01_decade_seismic_trend" name="textscan.01_decade_seismic_trend">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="01_decade_seismic_trend.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.01_decade_seismic_trend" name="01_decade_seismic_trend.csv" table="[01_decade_seismic_trend#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="integer" name="decade" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="1"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="2"/>
+            
+            
+            <column datatype="real" name="max_mag" ordinal="3"/>
+            
+            
+            <column datatype="real" name="avg_depth_km" ordinal="4"/>
+            
+            
+            <column datatype="integer" name="major_plus_count" ordinal="5"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="decade" datatype="integer" name="[decade]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="max_mag" datatype="real" name="[max_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_depth_km" datatype="real" name="[avg_depth_km]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="major_plus_count" datatype="integer" name="[major_plus_count]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="02_month_hour_heatmap" inline="true" name="federated.02_month_hour_heatmap" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="02_month_hour_heatmap" name="textscan.02_month_hour_heatmap">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="02_month_hour_heatmap.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.02_month_hour_heatmap" name="02_month_hour_heatmap.csv" table="[02_month_hour_heatmap#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="integer" name="month" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="hour" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="2"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="3"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="month" datatype="integer" name="[month]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="hour" datatype="integer" name="[hour]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="03_mag_category_distribution" inline="true" name="federated.03_mag_category_distribution" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="03_mag_category_distribution" name="textscan.03_mag_category_distribution">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="03_mag_category_distribution.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.03_mag_category_distribution" name="03_mag_category_distribution.csv" table="[03_mag_category_distribution#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="mag_category" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="1"/>
+            
+            
+            <column datatype="real" name="pct_share" ordinal="2"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="3"/>
+            
+            
+            <column datatype="real" name="avg_depth_km" ordinal="4"/>
+            
+            
+            <column datatype="integer" name="nepal_count" ordinal="5"/>
+            
+            
+            <column datatype="integer" name="himalaya_count" ordinal="6"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="mag_category" datatype="string" name="[mag_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="pct_share" datatype="real" name="[pct_share]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_depth_km" datatype="real" name="[avg_depth_km]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="nepal_count" datatype="integer" name="[nepal_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="himalaya_count" datatype="integer" name="[himalaya_count]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="04_regional_zone_comparison" inline="true" name="federated.04_regional_zone_comparison" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="04_regional_zone_comparison" name="textscan.04_regional_zone_comparison">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="04_regional_zone_comparison.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.04_regional_zone_comparison" name="04_regional_zone_comparison.csv" table="[04_regional_zone_comparison#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="region_zone" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="1"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="2"/>
+            
+            
+            <column datatype="real" name="max_mag" ordinal="3"/>
+            
+            
+            <column datatype="real" name="avg_depth_km" ordinal="4"/>
+            
+            
+            <column datatype="integer" name="major_plus_count" ordinal="5"/>
+            
+            
+            <column datatype="real" name="major_plus_pct" ordinal="6"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="region_zone" datatype="string" name="[region_zone]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="max_mag" datatype="real" name="[max_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_depth_km" datatype="real" name="[avg_depth_km]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="major_plus_count" datatype="integer" name="[major_plus_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="major_plus_pct" datatype="real" name="[major_plus_pct]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="05_himalayan_decade_trend" inline="true" name="federated.05_himalayan_decade_trend" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="05_himalayan_decade_trend" name="textscan.05_himalayan_decade_trend">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="05_himalayan_decade_trend.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.05_himalayan_decade_trend" name="05_himalayan_decade_trend.csv" table="[05_himalayan_decade_trend#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="integer" name="decade" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="himalaya_events" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="nepal_events" ordinal="2"/>
+            
+            
+            <column datatype="real" name="himalaya_avg_mag" ordinal="3"/>
+            
+            
+            <column datatype="real" name="nepal_max_mag" ordinal="4"/>
+            
+            
+            <column datatype="real" name="nepal_avg_depth" ordinal="5"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="decade" datatype="integer" name="[decade]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="himalaya_events" datatype="integer" name="[himalaya_events]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="nepal_events" datatype="integer" name="[nepal_events]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="himalaya_avg_mag" datatype="real" name="[himalaya_avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="nepal_max_mag" datatype="real" name="[nepal_max_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="nepal_avg_depth" datatype="real" name="[nepal_avg_depth]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="06_depth_category_severity" inline="true" name="federated.06_depth_category_severity" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="06_depth_category_severity" name="textscan.06_depth_category_severity">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="06_depth_category_severity.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.06_depth_category_severity" name="06_depth_category_severity.csv" table="[06_depth_category_severity#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="depth_category" ordinal="0"/>
+            
+            
+            <column datatype="string" name="mag_category" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="2"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="3"/>
+            
+            
+            <column datatype="real" name="avg_depth_km" ordinal="4"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="depth_category" datatype="string" name="[depth_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="mag_category" datatype="string" name="[mag_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_depth_km" datatype="real" name="[avg_depth_km]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="07_network_magtype_breakdown" inline="true" name="federated.07_network_magtype_breakdown" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="07_network_magtype_breakdown" name="textscan.07_network_magtype_breakdown">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="07_network_magtype_breakdown.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.07_network_magtype_breakdown" name="07_network_magtype_breakdown.csv" table="[07_network_magtype_breakdown#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="net" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="event_count" ordinal="1"/>
+            
+            
+            <column datatype="real" name="avg_mag" ordinal="2"/>
+            
+            
+            <column datatype="real" name="avg_depth_km" ordinal="3"/>
+            
+            
+            <column datatype="real" name="avg_rms" ordinal="4"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="net" datatype="string" name="[net]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="event_count" datatype="integer" name="[event_count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_mag" datatype="real" name="[avg_mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_depth_km" datatype="real" name="[avg_depth_km]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="avg_rms" datatype="real" name="[avg_rms]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="08_spatial_sample_15k" inline="true" name="federated.08_spatial_sample_15k" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="08_spatial_sample_15k" name="textscan.08_spatial_sample_15k">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="08_spatial_sample_15k.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.08_spatial_sample_15k" name="08_spatial_sample_15k.csv" table="[08_spatial_sample_15k#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="id" ordinal="0"/>
+            
+            
+            <column datatype="integer" name="year" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="decade" ordinal="2"/>
+            
+            
+            <column datatype="real" name="latitude" ordinal="3"/>
+            
+            
+            <column datatype="real" name="longitude" ordinal="4"/>
+            
+            
+            <column datatype="real" name="depth" ordinal="5"/>
+            
+            
+            <column datatype="real" name="mag" ordinal="6"/>
+            
+            
+            <column datatype="string" name="magType" ordinal="7"/>
+            
+            
+            <column datatype="string" name="mag_category" ordinal="8"/>
+            
+            
+            <column datatype="string" name="depth_category" ordinal="9"/>
+            
+            
+            <column datatype="string" name="region_zone" ordinal="10"/>
+            
+            
+            <column datatype="integer" name="is_nepal" ordinal="11"/>
+            
+            
+            <column datatype="integer" name="is_himalayan_belt" ordinal="12"/>
+            
+            
+            <column datatype="string" name="net" ordinal="13"/>
+            
+            
+            <column datatype="string" name="status" ordinal="14"/>
+            
+            
+            <column datatype="string" name="place" ordinal="15"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="id" datatype="string" name="[id]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="year" datatype="integer" name="[year]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="decade" datatype="integer" name="[decade]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="latitude" datatype="real" name="[latitude]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="longitude" datatype="real" name="[longitude]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="depth" datatype="real" name="[depth]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="mag" datatype="real" name="[mag]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="magType" datatype="string" name="[magType]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="mag_category" datatype="string" name="[mag_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="depth_category" datatype="string" name="[depth_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="region_zone" datatype="string" name="[region_zone]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="is_nepal" datatype="integer" name="[is_nepal]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="is_himalayan_belt" datatype="integer" name="[is_himalayan_belt]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="net" datatype="string" name="[net]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="status" datatype="string" name="[status]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="place" datatype="string" name="[place]" role="dimension" type="nominal"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="09_model_comparison_metrics" inline="true" name="federated.09_model_comparison_metrics" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="09_model_comparison_metrics" name="textscan.09_model_comparison_metrics">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="09_model_comparison_metrics.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.09_model_comparison_metrics" name="09_model_comparison_metrics.csv" table="[09_model_comparison_metrics#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="model" ordinal="0"/>
+            
+            
+            <column datatype="string" name="role" ordinal="1"/>
+            
+            
+            <column datatype="real" name="accuracy" ordinal="2"/>
+            
+            
+            <column datatype="real" name="weighted_precision" ordinal="3"/>
+            
+            
+            <column datatype="real" name="weighted_recall" ordinal="4"/>
+            
+            
+            <column datatype="real" name="weighted_f1" ordinal="5"/>
+            
+            
+            <column datatype="real" name="train_time_sec" ordinal="6"/>
+            
+            
+            <column datatype="string" name="best_params" ordinal="7"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="model" datatype="string" name="[model]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="role" datatype="string" name="[role]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="accuracy" datatype="real" name="[accuracy]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="weighted_precision" datatype="real" name="[weighted_precision]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="weighted_recall" datatype="real" name="[weighted_recall]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="weighted_f1" datatype="real" name="[weighted_f1]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="train_time_sec" datatype="real" name="[train_time_sec]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="best_params" datatype="string" name="[best_params]" role="dimension" type="nominal"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="10_feature_importance" inline="true" name="federated.10_feature_importance" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="10_feature_importance" name="textscan.10_feature_importance">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="10_feature_importance.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.10_feature_importance" name="10_feature_importance.csv" table="[10_feature_importance#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="integer" name="rank" ordinal="0"/>
+            
+            
+            <column datatype="string" name="feature" ordinal="1"/>
+            
+            
+            <column datatype="real" name="importance" ordinal="2"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="rank" datatype="integer" name="[rank]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="feature" datatype="string" name="[feature]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="importance" datatype="real" name="[importance]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="11_confusion_matrix" inline="true" name="federated.11_confusion_matrix" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="11_confusion_matrix" name="textscan.11_confusion_matrix">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="11_confusion_matrix.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.11_confusion_matrix" name="11_confusion_matrix.csv" table="[11_confusion_matrix#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="string" name="actual_category" ordinal="0"/>
+            
+            
+            <column datatype="string" name="predicted_category" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="count" ordinal="2"/>
+            
+            
+            <column datatype="real" name="row_pct" ordinal="3"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="actual_category" datatype="string" name="[actual_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="predicted_category" datatype="string" name="[predicted_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="count" datatype="integer" name="[count]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="row_pct" datatype="real" name="[row_pct]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+    
+    <datasource caption="12_per_class_metrics" inline="true" name="federated.12_per_class_metrics" version="18.1">
+      
+      
+      <connection class="federated">
+        
+        
+        <named-connections>
+          
+          
+          <named-connection caption="12_per_class_metrics" name="textscan.12_per_class_metrics">
+            
+            
+            <connection class="textscan" directory="tableau_exports" filename="12_per_class_metrics.csv" password="" server="" workgroup-auth-mode="as-is"/>
+            
+          
+          </named-connection>
+          
+        
+        </named-connections>
+        
+        
+        <relation connection="textscan.12_per_class_metrics" name="12_per_class_metrics.csv" table="[12_per_class_metrics#csv]" type="table">
+          
+          
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            
+            
+            <column datatype="integer" name="class_index" ordinal="0"/>
+            
+            
+            <column datatype="string" name="mag_category" ordinal="1"/>
+            
+            
+            <column datatype="integer" name="support" ordinal="2"/>
+            
+            
+            <column datatype="integer" name="true_positives" ordinal="3"/>
+            
+            
+            <column datatype="real" name="precision" ordinal="4"/>
+            
+            
+            <column datatype="real" name="recall" ordinal="5"/>
+            
+            
+            <column datatype="real" name="f1_score" ordinal="6"/>
+            
+          
+          </columns>
+          
+        
+        </relation>
+        
+      
+      </connection>
+      
+      
+      <column caption="class_index" datatype="integer" name="[class_index]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="mag_category" datatype="string" name="[mag_category]" role="dimension" type="nominal"/>
+      
+      
+      <column caption="support" datatype="integer" name="[support]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="true_positives" datatype="integer" name="[true_positives]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="precision" datatype="real" name="[precision]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="recall" datatype="real" name="[recall]" role="measure" type="quantitative"/>
+      
+      
+      <column caption="f1_score" datatype="real" name="[f1_score]" role="measure" type="quantitative"/>
+      
+    
+    </datasource>
+    
+  
+  </datasources>
+  
+  
+  <worksheets>
+    
+    
+    <worksheet name="V01_Decade_Seismic_Trend">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="01_decade_seismic_trend" name="federated.01_decade_seismic_trend"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.01_decade_seismic_trend].SUM([event_count])</rows>
+        
+        
+        <cols>[federated.01_decade_seismic_trend].[decade]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V02_Month_Hour_Heatmap">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="02_month_hour_heatmap" name="federated.02_month_hour_heatmap"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Square"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.02_month_hour_heatmap].[month]</rows>
+        
+        
+        <cols>[federated.02_month_hour_heatmap].[hour]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V03_Severity_Class_Distribution">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="03_mag_category_distribution" name="federated.03_mag_category_distribution"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.03_mag_category_distribution].[mag_category]</rows>
+        
+        
+        <cols>[federated.03_mag_category_distribution].SUM([event_count])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V04_Regional_Zone_Comparison">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="04_regional_zone_comparison" name="federated.04_regional_zone_comparison"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.04_regional_zone_comparison].[region_zone]</rows>
+        
+        
+        <cols>[federated.04_regional_zone_comparison].AVG([major_plus_pct])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V05_Himalayan_Decade_Trend">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="05_himalayan_decade_trend" name="federated.05_himalayan_decade_trend"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Line"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.05_himalayan_decade_trend].SUM([himalaya_events])</rows>
+        
+        
+        <cols>[federated.05_himalayan_decade_trend].[decade]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V06_Depth_Severity_Composition">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="06_depth_category_severity" name="federated.06_depth_category_severity"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.06_depth_category_severity].[depth_category]</rows>
+        
+        
+        <cols>[federated.06_depth_category_severity].SUM([event_count])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V07_Network_Catalog_Breakdown">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="07_network_magtype_breakdown" name="federated.07_network_magtype_breakdown"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.07_network_magtype_breakdown].[net]</rows>
+        
+        
+        <cols>[federated.07_network_magtype_breakdown].SUM([event_count])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V08_Global_Hazard_Map">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="08_spatial_sample_15k" name="federated.08_spatial_sample_15k"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Circle"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.08_spatial_sample_15k].AVG([latitude])</rows>
+        
+        
+        <cols>[federated.08_spatial_sample_15k].AVG([longitude])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V09_Depth_vs_Magnitude_Scatter">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="08_spatial_sample_15k" name="federated.08_spatial_sample_15k"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Circle"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.08_spatial_sample_15k].AVG([mag])</rows>
+        
+        
+        <cols>[federated.08_spatial_sample_15k].AVG([depth])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V10_Regional_Magnitude_Boxplot">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="08_spatial_sample_15k" name="federated.08_spatial_sample_15k"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Circle"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.08_spatial_sample_15k].AVG([mag])</rows>
+        
+        
+        <cols>[federated.08_spatial_sample_15k].[region_zone]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V11_Nepal_Himalayan_Map">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="08_spatial_sample_15k" name="federated.08_spatial_sample_15k"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Circle"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.08_spatial_sample_15k].AVG([latitude])</rows>
+        
+        
+        <cols>[federated.08_spatial_sample_15k].AVG([longitude])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V12_Model_Comparison_Benchmark">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="09_model_comparison_metrics" name="federated.09_model_comparison_metrics"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.09_model_comparison_metrics].AVG([weighted_f1])</rows>
+        
+        
+        <cols>[federated.09_model_comparison_metrics].[model]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V13_Feature_Importance_RF">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="10_feature_importance" name="federated.10_feature_importance"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.10_feature_importance].[feature]</rows>
+        
+        
+        <cols>[federated.10_feature_importance].AVG([importance])</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V14_Confusion_Matrix_Heatmap">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="11_confusion_matrix" name="federated.11_confusion_matrix"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Square"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.11_confusion_matrix].[actual_category]</rows>
+        
+        
+        <cols>[federated.11_confusion_matrix].[predicted_category]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+    
+    <worksheet name="V15_Per_Class_F1_Diagnostics">
+      
+      
+      <table>
+        
+        
+        <view>
+          
+          
+          <datasources>
+            
+            
+            <datasource caption="12_per_class_metrics" name="federated.12_per_class_metrics"/>
+            
+          
+          </datasources>
+          
+          
+          <aggregation value="true"/>
+          
+        
+        </view>
+        
+        
+        <panes>
+          
+          
+          <pane>
+            
+            
+            <mark class="Bar"/>
+            
+          
+          </pane>
+          
+        
+        </panes>
+        
+        
+        <rows>[federated.12_per_class_metrics].AVG([f1_score])</rows>
+        
+        
+        <cols>[federated.12_per_class_metrics].[mag_category]</cols>
+        
+      
+      </table>
+      
+    
+    </worksheet>
+    
+  
+    <worksheet name="KPI_Total_Events">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="01_decade_seismic_trend" name="federated.01_decade_seismic_trend"/>
+          </datasources>
+          <aggregation value="true"/>
+        </view>
+        <panes>
+          <pane>
+            <mark class="Text"/>
+          </pane>
+        </panes>
+        <rows>[federated.01_decade_seismic_trend].SUM([event_count])</rows>
+        <cols/>
+      </table>
+    </worksheet>
+    <worksheet name="KPI_Himalayan_Events">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="05_himalayan_decade_trend" name="federated.05_himalayan_decade_trend"/>
+          </datasources>
+          <aggregation value="true"/>
+        </view>
+        <panes>
+          <pane>
+            <mark class="Text"/>
+          </pane>
+        </panes>
+        <rows>[federated.05_himalayan_decade_trend].SUM([himalaya_events])</rows>
+        <cols/>
+      </table>
+    </worksheet>
+    <worksheet name="KPI_Nepal_Peak_Mag">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="05_himalayan_decade_trend" name="federated.05_himalayan_decade_trend"/>
+          </datasources>
+          <aggregation value="true"/>
+        </view>
+        <panes>
+          <pane>
+            <mark class="Text"/>
+          </pane>
+        </panes>
+        <rows>[federated.05_himalayan_decade_trend].MAX([nepal_max_mag])</rows>
+        <cols/>
+      </table>
+    </worksheet>
+    <worksheet name="KPI_Best_RF_WF1">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="09_model_comparison_metrics" name="federated.09_model_comparison_metrics"/>
+          </datasources>
+          <aggregation value="true"/>
+        </view>
+        <panes>
+          <pane>
+            <mark class="Text"/>
+          </pane>
+        </panes>
+        <rows>[federated.09_model_comparison_metrics].MAX([weighted_f1])</rows>
+        <cols/>
+      </table>
+    </worksheet>
+  </worksheets>
+  
+  
+  <dashboards>
+    
+    
+    <dashboard name="Executive_Seismic_Hazard_Dashboard">
+      
+      
+      <size maxheight="860" maxwidth="1360" minheight="860" minwidth="1360" sizing-mode="fixed"/>
+      
+      
+      <zones>
+        
+        
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          
+          
+          <zone h="50000" id="2" name="V01_Decade_Seismic_Trend" w="50000" x="0" y="0"/>
+          
+          
+          <zone h="50000" id="3" name="V08_Global_Hazard_Map" w="50000" x="50000" y="0"/>
+          
+          
+          <zone h="50000" id="4" name="V03_Severity_Class_Distribution" w="50000" x="0" y="50000"/>
+          
+          
+          <zone h="50000" id="5" name="V04_Regional_Zone_Comparison" w="50000" x="50000" y="50000"/>
+          
+        
+        </zone>
+        
+      
+      </zones>
+      
+    
+    </dashboard>
+    
+    
+    <dashboard name="Himalayan_Depth_Network_Dashboard">
+      
+      
+      <size maxheight="860" maxwidth="1360" minheight="860" minwidth="1360" sizing-mode="fixed"/>
+      
+      
+      <zones>
+        
+        
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          
+          
+          <zone h="50000" id="2" name="V11_Nepal_Himalayan_Map" w="50000" x="0" y="0"/>
+          
+          
+          <zone h="50000" id="3" name="V05_Himalayan_Decade_Trend" w="50000" x="50000" y="0"/>
+          
+          
+          <zone h="50000" id="4" name="V06_Depth_Severity_Composition" w="50000" x="0" y="50000"/>
+          
+          
+          <zone h="50000" id="5" name="V10_Regional_Magnitude_Boxplot" w="50000" x="50000" y="50000"/>
+          
+        
+        </zone>
+        
+      
+      </zones>
+      
+    
+    </dashboard>
+    
+    
+    <dashboard name="ML_Classification_Diagnostics_Dashboard">
+      
+      
+      <size maxheight="860" maxwidth="1360" minheight="860" minwidth="1360" sizing-mode="fixed"/>
+      
+      
+      <zones>
+        
+        
+        <zone h="100000" id="1" type-v2="layout-basic" w="100000" x="0" y="0">
+          
+          
+          <zone h="50000" id="2" name="V12_Model_Comparison_Benchmark" w="50000" x="0" y="0"/>
+          
+          
+          <zone h="50000" id="3" name="V13_Feature_Importance_RF" w="50000" x="50000" y="0"/>
+          
+          
+          <zone h="50000" id="4" name="V14_Confusion_Matrix_Heatmap" w="50000" x="0" y="50000"/>
+          
+          
+          <zone h="50000" id="5" name="V15_Per_Class_F1_Diagnostics" w="50000" x="50000" y="50000"/>
+          
+        
+        </zone>
+        
+      
+      </zones>
+      
+    
+    </dashboard>
+    
+  
+  </dashboards>
+  
+
+</workbook>

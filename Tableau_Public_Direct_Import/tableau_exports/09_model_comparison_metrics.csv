@@ -1,0 +1,6 @@
+model,role,accuracy,weighted_precision,weighted_recall,weighted_f1,train_time_sec,best_params
+Majority-Class Baseline,Baseline,0.4071,0.1657,0.4071,0.2355,0.01,constant_label=Moderate (4-5)
+Multinomial Logistic Regression,Comparison 1,0.7351,0.7179,0.7351,0.7173,88.85,regParam=0.01
+Decision Tree Classifier,Comparison 2,0.7525,0.7482,0.7525,0.7385,55.68,maxDepth=12
+Random Forest Classifier,Comparison 3,0.7608,0.7496,0.7608,0.7437,112.06,maxDepth=12
+Gaussian Naive Bayes Classifier,Comparison 4,0.2889,0.6041,0.2889,0.239,15.2,smoothing=1.0

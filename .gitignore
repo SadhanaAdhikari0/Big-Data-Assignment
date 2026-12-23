@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# PySpark / Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Large datasets (over GitHub 100 MB limit)
+Kaggle_Dataset/*.csv
+
+# Logs & temporary files
+Execution_Logs_and_Benchmark/
+*.log
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
